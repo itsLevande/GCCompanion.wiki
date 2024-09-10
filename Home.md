@@ -4,7 +4,7 @@ GCCompanion is broken up into 8 distinct sections,
 * [Course Line](https://github.com/itsLevande/GCCompanion/wiki/Course-Line)
 * [Notes](https://github.com/itsLevande/GCCompanion/wiki/Notes)
 * [Camera](https://github.com/itsLevande/GCCompanion/wiki/Camera)
-* Visualizers
+* [Visualizers](https://github.com/itsLevande/GCCompanion/wiki/Visualizers)
 * Particles
 * Background Color
 * Stage Objects
