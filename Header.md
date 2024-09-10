@@ -1,7 +1,7 @@
 The Header of a Stage has a few basic components that aren't too complex.
 
 | Component | Description |
-| :----- | :-----: |
+| :-----: | :-----: |
 | Chart Name | Name of the stage file* |
 | BGM Name | Name of the BGM audio file |
 | SHOT Name | Name of the SHOT audio file |
@@ -17,7 +17,7 @@ The Header of a Stage has a few basic components that aren't too complex.
 There is also a varying amount of changes to the draw distance that you can make, which each change having two components.
 
 | Component | Description |
-| :----- | :-----: |
+| :-----: | :-----: |
 | Timestamp | When the change occurs (in milliseconds)
 | Draw Distance | How many beats (1/4th measures) to draw in front of the avatar |
 
