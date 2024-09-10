@@ -20,6 +20,6 @@ Once your Course Line model is finished, select it and export it as a .obj file 
 
 When you have your .obj file, open up GCCompanion and drag that file into the Course Line scene. It will convert it to a courseline.csv file, which can be found in your %Appdata% > Roaming > GCCompanion folder.
 
-Open this file in Microsoft Excel, or Google Sheets, and fill out the MS column. You can refer the provided courseline.csv file that comes with the Example Stage.
+Open this file in Microsoft Excel, or Google Sheets, and fill out the MS column. You can refer the provided courseline.csv file that comes with the Example Stage to see what a completed file would look like.
  
 
