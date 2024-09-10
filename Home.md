@@ -11,6 +11,16 @@ GCCompanion is broken up into 8 distinct sections,
 
 Each section will provide information for how to go about the creation of that specific component of the stage, as well as any controls that you might need to know.
 
+The toolbar offers some extra controls for Stage creation. Under File, you will find
+
+| Option | Description |
+| :-----: | :-----: |
+| Save | Save the current component to file |
+| Save All | Save all components to file |
+| Load | Load the current component from file |
+| Load All | Load all components from file |
+| Export | Export to a Stage file |
+
 If you need any additional help outside of these pages, you are more than welcome to start a [Discussion](https://github.com/itsLevande/GCCompanion/discussions).
 
 If you run into a possible bug, or even a crash, you can open up an [Issue](https://github.com/itsLevande/GCCompanion/issues).
