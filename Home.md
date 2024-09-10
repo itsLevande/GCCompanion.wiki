@@ -15,10 +15,10 @@ The toolbar offers some extra controls for Stage creation. Under File, you will 
 
 | Option | Description |
 | :-----: | :-----: |
-| Save | Save the current component to file |
-| Save All | Save all components to file |
-| Load | Load the current component from file |
-| Load All | Load all components from file |
+| Save | Save the current section to file |
+| Save All | Save all sections to file |
+| Load | Load the current section from file |
+| Load All | Load all sections from file |
 | Export | Export to a Stage file |
 
 If you need any additional help outside of these pages, you are more than welcome to start a [Discussion](https://github.com/itsLevande/GCCompanion/discussions).
