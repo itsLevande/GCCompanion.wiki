@@ -7,3 +7,4 @@
   * [Particles](https://github.com/itsLevande/GCCompanion/wiki/Particles)
   * [Background Color](https://github.com/itsLevande/GCCompanion/wiki/Background-Color)
   * [Stage Objects](https://github.com/itsLevande/GCCompanion/wiki/Stage-Objects)
+* [Adding Stage files to Arcade](https://github.com/itsLevande/GCCompanion/wiki/Adding-Stage-files-to-Arcade)
