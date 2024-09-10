@@ -21,6 +21,8 @@ The toolbar offers some extra controls for Stage creation. Under File, you will 
 | Load All | Load all sections from file |
 | Export | Export to a Stage file |
 
+Due to limitations, Saving and Loading of files is entirely limited to a single folder, which can be found in %Appdata% > Roaming > GCCompanion. If you wish to work on multiple files, it is up to you to manually manage your workspace. Make frequent external backups to prevent loss of data due to an unforeseen issue.
+
 If you need any additional help outside of these pages, you are more than welcome to start a [Discussion](https://github.com/itsLevande/GCCompanion/discussions).
 
 If you run into a possible bug, or even a crash, you can open up an [Issue](https://github.com/itsLevande/GCCompanion/issues).
