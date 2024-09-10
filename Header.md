@@ -3,8 +3,8 @@ The Header of a Stage has a few basic components that aren't too complex.
 | Component | Description |
 | :-----: | :-----: |
 | Chart Name | Name of the stage file* |
-| BGM Name | Name of the BGM audio file |
-| SHOT Name | Name of the SHOT audio file |
+| BGM Name | Name of the BGM audio file (file must be a .wav) |
+| SHOT Name | Name of the SHOT audio file (file must be a .wav) |
 | End Time | When the stage ends (in seconds) |
 | Outro Time | When all stage models are hidden (in seconds) |
 | Audio Offset(?) | Possibly audio offset, keep at 0 |
