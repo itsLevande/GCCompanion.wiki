@@ -7,7 +7,7 @@ GCCompanion is broken up into 8 distinct sections,
 * [Visualizers](https://github.com/itsLevande/GCCompanion/wiki/Visualizers)
 * [Particles](https://github.com/itsLevande/GCCompanion/wiki/Particles)
 * [Background Color](https://github.com/itsLevande/GCCompanion/wiki/Background-Color)
-* Stage Objects
+* [Stage Objects](https://github.com/itsLevande/GCCompanion/wiki/Stage-Objects)
 
 Each section will provide information for how to go about the creation of that specific component of the stage, as well as any controls that you might need to know.
 
