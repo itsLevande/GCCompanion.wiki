@@ -7,7 +7,7 @@ The Camera section is a little complex, but also straightforward enough.
 | Follow Mode | How the Camera follows the avatar, more information below |
 | Projection Type | Perspective for normal projection, Orthographic for a flat view |
 | Camera Distance | The distance from the avatar |
-| Rotation | Basic rotation around the avatar, more information below* |
+| Rotation | Basic rotation, in degrees, around the avatar* |
 | Origin Offset | Offset to apply to the Camera from it's origin |
 | Global Field Near | Not sure, leave all at 0 for now |
 | Global Field Far | Not sure, leave all at 0 for now |
