@@ -1,7 +1,7 @@
 # Basic Overview
 GCCompanion is broken up into 8 distinct sections,
 * [Header](https://github.com/itsLevande/GCCompanion/wiki/Header)
-* Course Line
+* [Course Line](https://github.com/itsLevande/GCCompanion/wiki/Course-Line)
 * Camera
 * Visualizers
 * Particles
